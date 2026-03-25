@@ -1,5 +1,5 @@
-*
-!.gitignore
-!Main.hs
-!board.c
-!README.md
+board.o
+Main
+Main.hi
+Main.o
+
